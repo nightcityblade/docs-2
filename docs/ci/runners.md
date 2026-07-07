@@ -26,7 +26,7 @@ Check the full list of [GitHub-hosted runners][runners].
 
 ## Custom GitHub-hosted runners
 
-This type of runners execute inside a user-created Docker image that should have been previosuly created and uploaded to [DockerHub][dockerhub].
+This type of runners execute inside a user-created Docker image that should have been previously created and uploaded to [DockerHub][dockerhub].
 
 Include the `jobs.<job_id>.containers.image` property to make the job's steps execute inside the Docker container. Below is a full workflow example, that uses the `alpine:latest` image, with the environment variable `CUSTOM_VARIABLE = "author"`
 
